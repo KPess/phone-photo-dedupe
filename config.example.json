@@ -1,5 +1,5 @@
 {
-  "work_folder": "C:\\Users\\Kevin\\Pictures\\PhoneImport",
+  "work_folder": "C:\\Users\\<you>\\Pictures\\PhoneImport",
   "llama_server": "C:\\llm\\llama.cpp\\llama-server.exe",
   "vision_model": "C:\\llm\\models\\qwen3-vl-8b\\Qwen3VL-8B-Instruct-Q4_K_M.gguf",
   "vision_mmproj": "C:\\llm\\models\\qwen3-vl-8b\\mmproj-Qwen3VL-8B-Instruct-F16.gguf",

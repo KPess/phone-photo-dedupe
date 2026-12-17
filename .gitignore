@@ -4,3 +4,4 @@ __pycache__/
 *.log
 ai-renamer/
 _reports/
+config.json
