@@ -1,0 +1,4 @@
+pillow>=11.0
+pillow-heif>=0.20
+imagehash>=4.3
+numpy>=2.1

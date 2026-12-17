@@ -1,0 +1,12 @@
+{
+  "work_folder": "C:\\Users\\Kevin\\Pictures\\PhoneImport",
+  "llama_server": "C:\\llm\\llama.cpp\\llama-server.exe",
+  "vision_model": "C:\\llm\\models\\qwen3-vl-8b\\Qwen3VL-8B-Instruct-Q4_K_M.gguf",
+  "vision_mmproj": "C:\\llm\\models\\qwen3-vl-8b\\mmproj-Qwen3VL-8B-Instruct-F16.gguf",
+  "vision_port": 8081,
+  "vision_ctx": 8192,
+  "qwen4_port": 8080,
+  "qwen4_launcher": "C:\\llm\\llama.cpp\\start-qwen4-server.bat",
+  "phash_threshold": 4,
+  "dhash_threshold": 6
+}
